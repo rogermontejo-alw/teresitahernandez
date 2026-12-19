@@ -14,7 +14,7 @@ function Hero() {
           Diplomado teórico-práctico-demostrativo. 12 módulos, cupo limitado a 6 alumnos, en Mérida, Yucatán.
         </p>
         <div style={{display:"flex",gap:14,marginTop:4,flexWrap:"wrap"}}>
-          <Button href="#signup-form" variant="primary" size="lg">Quiero Apartar Mi Lugar</Button>
+          <Button href={window.WHATSAPP_URL} variant="primary" size="lg">Quiero Apartar Mi Lugar</Button>
         </div>
         </div>
         <img className="hero-photo" src="/assets/photos/teresita-frontal-2-cutout.png?v=2" alt="Dra. Teresita Hernández Tello" style={{width:"100%",maxWidth:520,maxHeight:640,objectFit:"contain",objectPosition:"bottom",justifySelf:"end"}} />

@@ -14,7 +14,7 @@ function Diferenciador() {
         <p style={{fontFamily:"var(--font-body)",fontSize:"var(--text-body-lg)",color:"oklch(from var(--text-on-inverse) l c h / 0.75)",lineHeight:"var(--leading-normal)",maxWidth:680,margin:"0 auto 32px"}}>
           La Dra. Teresita Hernández tiene más de 20 años de experiencia docente, además de su práctica clínica — una preparación pedagógica que la mayoría de quienes imparten cursos de odontología estética no tiene. Por eso en este diplomado no solo ves el procedimiento: aprendes a repetirlo, paso a paso, en tu propio consultorio.
         </p>
-        <Button href="#signup-form" variant="primary" size="lg">Quiero Aprender a Replicarlo</Button>
+        <Button href={window.WHATSAPP_URL} variant="primary" size="lg">Quiero Aprender a Replicarlo</Button>
       </div>
     </section>
   );
