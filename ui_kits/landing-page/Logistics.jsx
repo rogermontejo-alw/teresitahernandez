@@ -18,7 +18,7 @@ function Icon({ d }) {
 
 function Logistics() {
   const items = [
-    {icon:icons.calendar, label:"Inicio", value:"11 de enero, 2027"},
+    {icon:icons.calendar, label:"Inicio", value:"22 de febrero, 2027"},
     {icon:icons.clock, label:"Horario", value:"Lunes 8:30 am–12:30 pm y 3:00–6:00 pm (un lunes al mes)"},
     {icon:icons.pin, label:"Lugar", value:"Clínica Dental Hernández Tello, Mérida, Yucatán"},
     {icon:icons.users, label:"Cupo", value:"Limitado a 6 alumnos"},
