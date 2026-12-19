@@ -1,6 +1,8 @@
 const { Eyebrow, Badge } = window.TeresitaHernNdezEstheticDentistryDesignSystem_0dd396;
 
 function Docente() {
+  const [open, setOpen] = React.useState(false);
+  const pStyle = {fontFamily:"var(--font-body)",fontSize:"var(--text-body)",color:"var(--text-secondary)",lineHeight:"var(--leading-normal)",maxWidth:640};
   const credentials = [
     "Primera mujer mexicana admitida en Prostodoncia — University of Rochester",
     "Becada por Procter & Gamble — Universidad de Washington",
@@ -18,12 +20,23 @@ function Docente() {
         <div>
           <Eyebrow>Tu Docente</Eyebrow>
           <h2 style={{fontSize:"var(--text-display-md)",marginBottom:20}}>Dra. Teresita Hernández Tello</h2>
-          <p style={{fontFamily:"var(--font-body)",fontSize:"var(--text-body)",color:"var(--text-secondary)",lineHeight:"var(--leading-normal)",maxWidth:640}}>
-            Cirujana Dentista egresada con honores por la Universidad Autónoma de Yucatán y especialista certificada por el Consejo Mexicano de Rehabilitación Oral y Maxilofacial. Especialista en Prostodoncia por el Eastman Institute for Oral Health de la University of Rochester (Nueva York), un posgrado acreditado por CODA que admite solo a 3 residentes por año: fue la primera mujer mexicana admitida en ese programa y es, hasta hoy, la única especialista en la península de Yucatán formada ahí. Cuenta además con un diplomado en Implantología CAD-CAM (UNAM) y formación con referentes mundiales de la odontología estética: Christian Coachman, Pascal Magne, Gerard Chiche, Sidney Kina, Florin Cofar, Hirata, Clavijo, Calamita, Bezerra, Higashi, Pineyro, Carvalho y Da Silva, en Estados Unidos, Perú y Brasil.
-          </p>
-          <p style={{fontFamily:"var(--font-body)",fontSize:"var(--text-body)",color:"var(--text-secondary)",lineHeight:"var(--leading-normal)",maxWidth:640}}>
-            En el ámbito educativo, cuenta con las especialidades en Docencia y en Salud Pública y la Maestría en Innovación Educativa (UADY). Suma más de 20 años de práctica clínica y más de 20 años de experiencia docente, desde nivel medio hasta posgrado, en instituciones como la Universidad Autónoma de Yucatán y la Benemérita Universidad Autónoma de Puebla. Actualmente es Coordinadora de la Especialidad en Odontología Restauradora en la Universidad del Valle de Guerrero, en Mérida.
-          </p>
+          {open ? (
+            <React.Fragment>
+            <p style={pStyle}>
+              Cirujana Dentista egresada con honores por la Universidad Autónoma de Yucatán y especialista certificada por el Consejo Mexicano de Rehabilitación Oral y Maxilofacial. Especialista en Prostodoncia por el Eastman Institute for Oral Health de la University of Rochester (Nueva York), un posgrado acreditado por CODA que admite solo a 3 residentes por año: fue la primera mujer mexicana admitida en ese programa y es, hasta hoy, la única especialista en la península de Yucatán formada ahí. Cuenta además con un diplomado en Implantología CAD-CAM (UNAM) y formación con referentes mundiales de la odontología estética: Christian Coachman, Pascal Magne, Gerard Chiche, Sidney Kina, Florin Cofar, Hirata, Clavijo, Calamita, Bezerra, Higashi, Pineyro, Carvalho y Da Silva, en Estados Unidos, Perú y Brasil.
+            </p>
+            <p style={pStyle}>
+              En el ámbito educativo, cuenta con las especialidades en Docencia y en Salud Pública y la Maestría en Innovación Educativa (UADY). Suma más de 20 años de práctica clínica y más de 20 años de experiencia docente, desde nivel medio hasta posgrado, en instituciones como la Universidad Autónoma de Yucatán y la Benemérita Universidad Autónoma de Puebla. Actualmente es Coordinadora de la Especialidad en Odontología Restauradora en la Universidad del Valle de Guerrero, en Mérida.
+            </p>
+            </React.Fragment>
+          ) : (
+            <p style={pStyle}>
+              Cirujana Dentista con honores por la UADY y especialista en Prostodoncia por la University of Rochester (Nueva York), donde fue la primera mujer mexicana admitida. Más de 20 años de práctica clínica y de docencia; actualmente coordina la Especialidad en Odontología Restauradora en la Universidad del Valle de Guerrero.
+            </p>
+          )}
+          <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} style={{background:"none",border:"none",padding:0,cursor:"pointer",fontFamily:"var(--font-accent)",fontSize:15,fontWeight:600,letterSpacing:"0.04em",color:"var(--brand-primary)",textDecoration:"underline",textUnderlineOffset:4}}>
+            {open ? "Leer menos ↑" : "Leer más ↓"}
+          </button>
           <div style={{display:"flex",gap:10,flexWrap:"wrap",marginTop:20}}>
             {credentials.map((c) => <Badge key={c} tone="ice">{c}</Badge>)}
           </div>
