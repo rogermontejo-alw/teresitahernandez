@@ -1,7 +1,6 @@
 const { Eyebrow } = window.TeresitaHernNdezEstheticDentistryDesignSystem_0dd396;
 
 function Docente() {
-  const [open, setOpen] = React.useState(false);
   const pStyle = {fontFamily:"var(--font-body)",fontSize:"var(--text-body)",color:"var(--text-secondary)",lineHeight:"var(--leading-normal)",maxWidth:640};
   const bio = [
     "Cirujano Dentista egresada con honores por la Universidad Autónoma de Yucatán (UADY) y especialista certificada por el Consejo Mexicano de Rehabilitación Oral y Maxilofacial desde 2012.",
@@ -18,11 +17,11 @@ function Docente() {
         <div>
           <Eyebrow>Tu Docente</Eyebrow>
           <h2 style={{fontSize:"var(--text-display-md)",marginBottom:20}}>Dra. Teresita Hernández Tello</h2>
-          {bio.slice(0, open ? bio.length : 2).map((t) => <p key={t} style={pStyle}>{t}</p>)}
-          <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} style={{background:"none",border:"none",padding:0,cursor:"pointer",fontFamily:"var(--font-accent)",fontSize:15,fontWeight:600,letterSpacing:"0.04em",color:"var(--brand-primary)",textDecoration:"underline",textUnderlineOffset:4}}>
-            {open ? "Leer menos ↑" : "Leer más ↓"}
-          </button>
+          {bio.slice(0, 3).map((t) => <p key={t} style={pStyle}>{t}</p>)}
         </div>
+      </div>
+      <div style={{maxWidth:"var(--container-max)",margin:"40px auto 0",background:"var(--surface-sunken)",borderRadius:"var(--radius-lg)",padding:"32px 40px"}}>
+        <p style={{...pStyle,maxWidth:880,margin:"0 auto",textAlign:"center"}}>{bio[3]}</p>
       </div>
     </section>
   );
