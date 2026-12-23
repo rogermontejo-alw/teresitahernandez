@@ -18,7 +18,7 @@ function Docente() {
         <div>
           <Eyebrow>Tu Docente</Eyebrow>
           <h2 style={{fontSize:"var(--text-display-md)",marginBottom:20}}>Dra. Teresita Hernández Tello</h2>
-          {bio.slice(0, open ? bio.length : 1).map((t) => <p key={t} style={pStyle}>{t}</p>)}
+          {bio.slice(0, open ? bio.length : 2).map((t) => <p key={t} style={pStyle}>{t}</p>)}
           <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} style={{background:"none",border:"none",padding:0,cursor:"pointer",fontFamily:"var(--font-accent)",fontSize:15,fontWeight:600,letterSpacing:"0.04em",color:"var(--brand-primary)",textDecoration:"underline",textUnderlineOffset:4}}>
             {open ? "Leer menos ↑" : "Leer más ↓"}
           </button>
